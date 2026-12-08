@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tirante Engenharia Estrutural · Projeto estrutural, fundações, estruturas metálicas e laudos</title>
+  <meta name="description" content="Projeto estrutural em concreto armado e aço, fundações, laudos e reforço de estruturas para casas, edifícios e galpões. Projeto compatibilizado com a arquitetura, ART em todo trabalho e acompanhamento de obra." />
+  <meta name="theme-color" content="#0d1621" />
+  <link rel="canonical" href="https://wesleymsqt.github.io/landing-structural-engineering/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Tirante Engenharia Estrutural" />
+  <meta property="og:url" content="https://wesleymsqt.github.io/landing-structural-engineering/" />
+  <meta property="og:title" content="Tirante Engenharia Estrutural · Projeto estrutural sem surpresa na obra" />
+  <meta property="og:description" content="Concreto armado, estruturas metálicas, fundações, laudos e reforço. ART em todo projeto e engenheiro acompanhando a execução." />
+  <meta property="og:image" content="https://wesleymsqt.github.io/landing-structural-engineering/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Estrutura de um edifício desenhada em linhas azuis sobre fundo escuro, com o texto Projeto estrutural sem surpresa na obra." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tirante Engenharia Estrutural · Projeto estrutural sem surpresa na obra" />
+  <meta name="twitter:description" content="Concreto armado, estruturas metálicas, fundações, laudos e reforço. ART em todo projeto." />
+  <meta name="twitter:image" content="https://wesleymsqt.github.io/landing-structural-engineering/assets/og-image.jpg" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- Marca: treliça (tirante + diagonais) num bloco laranja -->
+    <symbol id="logo-mark" viewBox="0 0 48 48">
+      <rect x="2" y="2" width="44" height="44" rx="6" fill="#ff6a13" />
+      <g fill="none" stroke="#0d1621" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M9 34h30M13 16h22M9 34l4-18 7 18 7-18 7 18 5-18" />
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z" /></symbol>
+    <symbol id="i-art" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6Z" /><path d="M15 3v4h4M9 12h7M9 15.5h7" /><path d="m9 19 1.4 1.2L13 18" /></g></symbol>
+    <symbol id="i-norm" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-5 8 5v12Z" /><path d="M9 20v-6h6v6M4 8h16" /></g></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 2.8 8 4.6v9.2l-8 4.6-8-4.6V7.4Z" /><path d="m4 7.4 8 4.6 8-4.6M12 12v9.2" /></g></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7" /></g></symbol>
+    <symbol id="i-quote" viewBox="0 0 32 32"><path fill="currentColor" d="M4 26V17c0-6 3-10 9-11v4c-3 .8-4.6 2.8-4.8 6H13v10Zm15 0V17c0-6 3-10 9-11v4c-3 .8-4.6 2.8-4.8 6H28v10Z" /></symbol>
+
+    <!-- Serviços (40x40) -->
+    <symbol id="s-concrete" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36V8h28v28" /><path d="M6 17h28M6 26h28M15 8v28M25 8v28" /><path d="M3 36h34" /></g></symbol>
+    <symbol id="s-steel" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 34V18L20 6l16 12v16" /><path d="M4 18h32M8 18l6-4.5 4 4.5 4-9 4 9 4-4.5 6 4.5" /><path d="M2 34h36" /></g></symbol>
+    <symbol id="s-found" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h36" /><path d="M8 16V8h24v8" /><path d="M11 16v20M20 16v20M29 16v20" /><path d="M6 22l3 2M34 26l-3 2M17 30l-3 1" /></g></symbol>
+    <symbol id="s-report" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h18l7 7v25H7Z" /><path d="M25 4v7h7" /><path d="m12 17 4 3-2 4 5 3-1 4" /><circle cx="25" cy="25" r="5" /><path d="m28.6 28.6 4.4 4.4" /></g></symbol>
+    <symbol id="s-retrofit" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 36V6M32 36V6M3 36h34" /><path d="M8 14h24M8 26h24" /><path d="M12 10h16v8H12zM12 22h16v8H12z" stroke-dasharray="2.5 2.5" /></g></symbol>
+    <symbol id="s-site" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22a11 11 0 0 1 22 0" /><path d="M6 22h28v3H6zM17 12V9h6v3" /><path d="M14 31h12M20 25v6" /><path d="m4 36 32 0" /></g></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="topo">
+    <a class="brand" href="#topo" aria-label="Tirante Engenharia Estrutural, início">
+      <svg class="brand__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+      <span class="brand__name">Tirante<small>Engenharia Estrutural</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#processo">Como trabalhamos</a>
+      <a href="#sobre">Quem assina</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn--primary btn--sm header__cta" href="#contato">Pedir orçamento</a>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="hero__fallback" aria-hidden="true"><svg class="bp bp--hero" viewBox="0 0 320 200" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g class="bp__grid"><path d="M0 0V200"/><path d="M20 0V200"/><path d="M40 0V200"/><path d="M60 0V200"/><path d="M80 0V200"/><path d="M100 0V200"/><path d="M120 0V200"/><path d="M140 0V200"/><path d="M160 0V200"/><path d="M180 0V200"/><path d="M200 0V200"/><path d="M220 0V200"/><path d="M240 0V200"/><path d="M260 0V200"/><path d="M280 0V200"/><path d="M300 0V200"/><path d="M320 0V200"/><path d="M0 0H320"/><path d="M0 20H320"/><path d="M0 40H320"/><path d="M0 60H320"/><path d="M0 80H320"/><path d="M0 100H320"/><path d="M0 120H320"/><path d="M0 140H320"/><path d="M0 160H320"/><path d="M0 180H320"/><path d="M0 200H320"/></g><g class="bp__main"><path d="M110 182V26H210V182"/><path d="M106 169.0H214"/><path d="M106 156.0H214"/><path d="M106 143.0H214"/><path d="M106 130.0H214"/><path d="M106 117.0H214"/><path d="M106 104.0H214"/><path d="M106 91.0H214"/><path d="M106 78.0H214"/><path d="M106 65.0H214"/><path d="M106 52.0H214"/><path d="M106 39.0H214"/><path d="M135 182V26"/><path d="M160 182V26"/><path d="M185 182V26"/></g><g class="bp__thin"><rect x="116" y="173.0" width="13" height="5.0"/><rect x="141" y="173.0" width="13" height="5.0"/><rect x="166" y="173.0" width="13" height="5.0"/><rect x="191" y="173.0" width="13" height="5.0"/><rect x="116" y="160.0" width="13" height="5.0"/><rect x="141" y="160.0" width="13" height="5.0"/><rect x="166" y="160.0" width="13" height="5.0"/><rect x="191" y="160.0" width="13" height="5.0"/><rect x="116" y="147.0" width="13" height="5.0"/><rect x="141" y="147.0" width="13" height="5.0"/><rect x="166" y="147.0" width="13" height="5.0"/><rect x="191" y="147.0" width="13" height="5.0"/><rect x="116" y="134.0" width="13" height="5.0"/><rect x="141" y="134.0" width="13" height="5.0"/><rect x="166" y="134.0" width="13" height="5.0"/><rect x="191" y="134.0" width="13" height="5.0"/><rect x="116" y="121.0" width="13" height="5.0"/><rect x="141" y="121.0" width="13" height="5.0"/><rect x="166" y="121.0" width="13" height="5.0"/><rect x="191" y="121.0" width="13" height="5.0"/><rect x="116" y="108.0" width="13" height="5.0"/><rect x="141" y="108.0" width="13" height="5.0"/><rect x="166" y="108.0" width="13" height="5.0"/><rect x="191" y="108.0" width="13" height="5.0"/><rect x="116" y="95.0" width="13" height="5.0"/><rect x="141" y="95.0" width="13" height="5.0"/><rect x="166" y="95.0" width="13" height="5.0"/><rect x="191" y="95.0" width="13" height="5.0"/><rect x="116" y="82.0" width="13" height="5.0"/><rect x="141" y="82.0" width="13" height="5.0"/><rect x="166" y="82.0" width="13" height="5.0"/><rect x="191" y="82.0" width="13" height="5.0"/><rect x="116" y="69.0" width="13" height="5.0"/><rect x="141" y="69.0" width="13" height="5.0"/><rect x="166" y="69.0" width="13" height="5.0"/><rect x="191" y="69.0" width="13" height="5.0"/><rect x="116" y="56.0" width="13" height="5.0"/><rect x="141" y="56.0" width="13" height="5.0"/><rect x="166" y="56.0" width="13" height="5.0"/><rect x="191" y="56.0" width="13" height="5.0"/><rect x="116" y="43.0" width="13" height="5.0"/><rect x="141" y="43.0" width="13" height="5.0"/><rect x="166" y="43.0" width="13" height="5.0"/><rect x="191" y="43.0" width="13" height="5.0"/><rect x="116" y="30.0" width="13" height="5.0"/><rect x="141" y="30.0" width="13" height="5.0"/><rect x="166" y="30.0" width="13" height="5.0"/><rect x="191" y="30.0" width="13" height="5.0"/></g><path class="bp__ground" d="M20 182H300"/><g class="bp__dim"><path d="M232 26V182M228 26h8M228 182h8"/><text x="240" y="108">36,0 m</text><path d="M110 192H210M110 188v8M210 188v8"/><text x="142" y="200">20,0 m</text></g><g class="bp__accent"><path d="M70 182V40M64 40h120M70 40l-14 10M150 40v30"/><rect x="146" y="70" width="8" height="6"/></g></svg></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="hero__kicker">Concreto armado, aço e fundações</p>
+            <h1 id="hero-title" class="h1">Projeto estrutural sem surpresa na obra.</h1>
+            <p class="hero__lead">Calculamos a estrutura de casas, edifícios e galpões já compatibilizada com a arquitetura e as instalações.<span class="lead-more"> Todo projeto sai com ART, e o engenheiro acompanha as etapas críticas da execução.</span></p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contato">Pedir orçamento <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+              <a class="btn btn--ghost" href="#projetos">Ver projetos</a>
+            </div>
+            <ul class="hero__perks">
+              <li><svg aria-hidden="true"><use href="#i-art" /></svg> ART em todo projeto</li>
+              <li><svg aria-hidden="true"><use href="#i-norm" /></svg> NBR 6118, 6122 e 8800</li>
+              <li><svg aria-hidden="true"><use href="#i-cube" /></svg> Modelo 3D compatibilizado</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Carimbo da prancha: etapa da montagem (atualizado pelo JS) -->
+        <aside class="stamp" aria-live="polite">
+          <div class="stamp__row">
+            <span class="stamp__sheet">Prancha <b data-stage-n>E-01</b>/04</span>
+            <span class="stamp__scale">Esc. 1:250</span>
+          </div>
+          <p class="stamp__title" data-stage-title>Fundações e pilares</p>
+          <p class="stamp__spec" data-stage-spec>Estacas Ø 40 cm, blocos de coroamento e pilares do térreo.</p>
+          <div class="stamp__bar" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
+          <p class="stamp__hint"><svg aria-hidden="true"><use href="#i-wind" /></svg> Role para montar. Clique para soprar uma rajada de vento.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ NÚMEROS ============ -->
+    <section class="stats" aria-label="Números do escritório">
+      <div class="container stats__grid">
+        <div class="stat"><p class="stat__n"><span data-count="12">12</span><small>anos</small></p><p class="stat__l">projetando estruturas</p></div>
+        <div class="stat"><p class="stat__n"><span data-count="340">340</span><small>projetos</small></p><p class="stat__l">entregues com ART</p></div>
+        <div class="stat"><p class="stat__n"><span data-count="210">210</span><small>mil m²</small></p><p class="stat__l">de área calculada</p></div>
+        <div class="stat"><p class="stat__n"><span data-count="48">48</span><small>horas úteis</small></p><p class="stat__l">para enviar o orçamento</p></div>
+      </div>
+      <p class="container demo-note">Números ilustrativos deste modelo de página.</p>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section section--dark services" id="servicos" aria-labelledby="sv-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <h2 id="sv-title" class="h2" data-reveal>Da fundação à cobertura, com cálculo e detalhe para executar.</h2>
+          <p class="section__lead" data-reveal>Cada serviço entrega pranchas prontas para a obra, memorial de cálculo e ART. Escolha um e já levamos o assunto para o formulário.</p>
+        </header>
+        <div class="sv-grid">
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-concrete" /></svg>
+            <h3>Projeto estrutural em concreto armado</h3>
+            <p>Casas, sobrados e edifícios: lançamento da estrutura, cálculo, detalhamento das armaduras e pranchas de forma.</p>
+            <a class="sv__link" href="#contato" data-topic="Concreto armado">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-steel" /></svg>
+            <h3>Estruturas metálicas</h3>
+            <p>Galpões, coberturas, mezaninos e escadas em aço, com as ligações detalhadas para a fabricação e a montagem.</p>
+            <a class="sv__link" href="#contato" data-topic="Estrutura metálica">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-found" /></svg>
+            <h3>Fundações e contenções</h3>
+            <p>A fundação certa para o que a sondagem mostrou: sapatas, estacas, radier e muros de arrimo.</p>
+            <a class="sv__link" href="#contato" data-topic="Fundações">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-report" /></svg>
+            <h3>Laudos e inspeções</h3>
+            <p>Vistoria de trincas, fissuras, infiltrações e corrosão de armaduras, com diagnóstico e laudo técnico assinado.</p>
+            <a class="sv__link" href="#contato" data-topic="Laudo ou reforço">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-retrofit" /></svg>
+            <h3>Reforço e recuperação</h3>
+            <p>Projeto para ampliar, subir um pavimento, mudar o uso ou recuperar uma estrutura sem demolir o que pode ficar.</p>
+            <a class="sv__link" href="#contato" data-topic="Laudo ou reforço">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+          <article class="sv">
+            <svg class="sv__icon" aria-hidden="true"><use href="#s-site" /></svg>
+            <h3>Acompanhamento de obra</h3>
+            <p>Visitas antes das concretagens e montagens para conferir formas, armaduras e ligações antes de liberar.</p>
+            <a class="sv__link" href="#contato" data-topic="Acompanhamento de obra">Orçar este serviço <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section section--light projects" id="projetos" aria-labelledby="pj-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <h2 id="pj-title" class="h2" data-reveal>Obras que saíram da prancha.</h2>
+          <p class="section__lead" data-reveal>Um recorte do que calculamos nos últimos anos, do residencial ao industrial.</p>
+        </header>
+        <div class="pj-grid">
+          <article class="pj pj--wide" data-photo="assets/fotos/projeto-1.jpg" data-alt="Edifício residencial de 12 pavimentos">
+            <div class="pj__art"><svg class="bp" viewBox="0 0 320 200" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g class="bp__grid"><path d="M0 0V200"/><path d="M20 0V200"/><path d="M40 0V200"/><path d="M60 0V200"/><path d="M80 0V200"/><path d="M100 0V200"/><path d="M120 0V200"/><path d="M140 0V200"/><path d="M160 0V200"/><path d="M180 0V200"/><path d="M200 0V200"/><path d="M220 0V200"/><path d="M240 0V200"/><path d="M260 0V200"/><path d="M280 0V200"/><path d="M300 0V200"/><path d="M320 0V200"/><path d="M0 0H320"/><path d="M0 20H320"/><path d="M0 40H320"/><path d="M0 60H320"/><path d="M0 80H320"/><path d="M0 100H320"/><path d="M0 120H320"/><path d="M0 140H320"/><path d="M0 160H320"/><path d="M0 180H320"/><path d="M0 200H320"/></g><g class="bp__main"><path d="M110 182V26H210V182"/><path d="M106 169.0H214"/><path d="M106 156.0H214"/><path d="M106 143.0H214"/><path d="M106 130.0H214"/><path d="M106 117.0H214"/><path d="M106 104.0H214"/><path d="M106 91.0H214"/><path d="M106 78.0H214"/><path d="M106 65.0H214"/><path d="M106 52.0H214"/><path d="M106 39.0H214"/><path d="M135 182V26"/><path d="M160 182V26"/><path d="M185 182V26"/></g><g class="bp__thin"><rect x="116" y="173.0" width="13" height="5.0"/><rect x="141" y="173.0" width="13" height="5.0"/><rect x="166" y="173.0" width="13" height="5.0"/><rect x="191" y="173.0" width="13" height="5.0"/><rect x="116" y="160.0" width="13" height="5.0"/><rect x="141" y="160.0" width="13" height="5.0"/><rect x="166" y="160.0" width="13" height="5.0"/><rect x="191" y="160.0" width="13" height="5.0"/><rect x="116" y="147.0" width="13" height="5.0"/><rect x="141" y="147.0" width="13" height="5.0"/><rect x="166" y="147.0" width="13" height="5.0"/><rect x="191" y="147.0" width="13" height="5.0"/><rect x="116" y="134.0" width="13" height="5.0"/><rect x="141" y="134.0" width="13" height="5.0"/><rect x="166" y="134.0" width="13" height="5.0"/><rect x="191" y="134.0" width="13" height="5.0"/><rect x="116" y="121.0" width="13" height="5.0"/><rect x="141" y="121.0" width="13" height="5.0"/><rect x="166" y="121.0" width="13" height="5.0"/><rect x="191" y="121.0" width="13" height="5.0"/><rect x="116" y="108.0" width="13" height="5.0"/><rect x="141" y="108.0" width="13" height="5.0"/><rect x="166" y="108.0" width="13" height="5.0"/><rect x="191" y="108.0" width="13" height="5.0"/><rect x="116" y="95.0" width="13" height="5.0"/><rect x="141" y="95.0" width="13" height="5.0"/><rect x="166" y="95.0" width="13" height="5.0"/><rect x="191" y="95.0" width="13" height="5.0"/><rect x="116" y="82.0" width="13" height="5.0"/><rect x="141" y="82.0" width="13" height="5.0"/><rect x="166" y="82.0" width="13" height="5.0"/><rect x="191" y="82.0" width="13" height="5.0"/><rect x="116" y="69.0" width="13" height="5.0"/><rect x="141" y="69.0" width="13" height="5.0"/><rect x="166" y="69.0" width="13" height="5.0"/><rect x="191" y="69.0" width="13" height="5.0"/><rect x="116" y="56.0" width="13" height="5.0"/><rect x="141" y="56.0" width="13" height="5.0"/><rect x="166" y="56.0" width="13" height="5.0"/><rect x="191" y="56.0" width="13" height="5.0"/><rect x="116" y="43.0" width="13" height="5.0"/><rect x="141" y="43.0" width="13" height="5.0"/><rect x="166" y="43.0" width="13" height="5.0"/><rect x="191" y="43.0" width="13" height="5.0"/><rect x="116" y="30.0" width="13" height="5.0"/><rect x="141" y="30.0" width="13" height="5.0"/><rect x="166" y="30.0" width="13" height="5.0"/><rect x="191" y="30.0" width="13" height="5.0"/></g><path class="bp__ground" d="M20 182H300"/><g class="bp__dim"><path d="M232 26V182M228 26h8M228 182h8"/><text x="240" y="108">36,0 m</text><path d="M110 192H210M110 188v8M210 188v8"/><text x="142" y="200">20,0 m</text></g><g class="bp__accent"><path d="M70 182V40M64 40h120M70 40l-14 10M150 40v30"/><rect x="146" y="70" width="8" height="6"/></g></svg></div>
+            <div class="pj__body">
+              <p class="pj__type">Residencial vertical</p>
+              <h3>Edifício de 12 pavimentos</h3>
+              <dl class="pj__specs"><div><dt>Área</dt><dd>9.600 m²</dd></div><div><dt>Sistema</dt><dd>Concreto armado e lajes protendidas</dd></div></dl>
+            </div>
+          </article>
+          <article class="pj" data-photo="assets/fotos/projeto-2.jpg" data-alt="Galpão logístico em estrutura metálica">
+            <div class="pj__art"><svg class="bp" viewBox="0 0 320 200" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g class="bp__grid"><path d="M0 0V200"/><path d="M20 0V200"/><path d="M40 0V200"/><path d="M60 0V200"/><path d="M80 0V200"/><path d="M100 0V200"/><path d="M120 0V200"/><path d="M140 0V200"/><path d="M160 0V200"/><path d="M180 0V200"/><path d="M200 0V200"/><path d="M220 0V200"/><path d="M240 0V200"/><path d="M260 0V200"/><path d="M280 0V200"/><path d="M300 0V200"/><path d="M320 0V200"/><path d="M0 0H320"/><path d="M0 20H320"/><path d="M0 40H320"/><path d="M0 60H320"/><path d="M0 80H320"/><path d="M0 100H320"/><path d="M0 120H320"/><path d="M0 140H320"/><path d="M0 160H320"/><path d="M0 180H320"/><path d="M0 200H320"/></g><g class="bp__main"><path d="M40 176V104M280 176V104M40 104L160 64L280 104M40 104H280"/></g><g class="bp__thin"><path d="M40 104L60 97.3"/><path d="M60 104V97.3"/><path d="M60 104L80 90.7"/><path d="M80 104V90.7"/><path d="M80 104L100 84.0"/><path d="M100 104V84.0"/><path d="M100 104L120 77.3"/><path d="M120 104V77.3"/><path d="M120 104L140 70.7"/><path d="M140 104V70.7"/><path d="M140 104L160 64.0"/><path d="M160 104V64.0"/><path d="M160 104L180 70.7"/><path d="M180 104V70.7"/><path d="M180 104L200 77.3"/><path d="M200 104V77.3"/><path d="M200 104L220 84.0"/><path d="M220 104V84.0"/><path d="M220 104L240 90.7"/><path d="M240 104V90.7"/><path d="M240 104L260 97.3"/><path d="M260 104V97.3"/><path d="M260 104L280 104.0"/><path d="M280 104V104.0"/></g><path class="bp__ground" d="M14 176H306"/><g class="bp__dim"><path d="M40 188H280M40 184v8M280 184v8"/><text x="138" y="198">48,0 m</text><path d="M296 104V176M292 104h8M292 176h8"/><text x="250" y="144">9,0 m</text></g><g class="bp__accent"><circle cx="40" cy="104" r="4"/><circle cx="280" cy="104" r="4"/><circle cx="160" cy="64" r="4"/></g></svg></div>
+            <div class="pj__body">
+              <p class="pj__type">Industrial</p>
+              <h3>Galpão logístico</h3>
+              <dl class="pj__specs"><div><dt>Área</dt><dd>4.800 m²</dd></div><div><dt>Sistema</dt><dd>Pórticos e treliças em aço</dd></div></dl>
+            </div>
+          </article>
+          <article class="pj" data-photo="assets/fotos/projeto-3.jpg" data-alt="Residência com balanço de 4 metros">
+            <div class="pj__art"><svg class="bp" viewBox="0 0 320 200" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g class="bp__grid"><path d="M0 0V200"/><path d="M20 0V200"/><path d="M40 0V200"/><path d="M60 0V200"/><path d="M80 0V200"/><path d="M100 0V200"/><path d="M120 0V200"/><path d="M140 0V200"/><path d="M160 0V200"/><path d="M180 0V200"/><path d="M200 0V200"/><path d="M220 0V200"/><path d="M240 0V200"/><path d="M260 0V200"/><path d="M280 0V200"/><path d="M300 0V200"/><path d="M320 0V200"/><path d="M0 0H320"/><path d="M0 20H320"/><path d="M0 40H320"/><path d="M0 60H320"/><path d="M0 80H320"/><path d="M0 100H320"/><path d="M0 120H320"/><path d="M0 140H320"/><path d="M0 160H320"/><path d="M0 180H320"/><path d="M0 200H320"/></g><g class="bp__main"><path d="M50 176V128H190V176"/><path d="M110 128V80H290V128H110"/></g><g class="bp__thin"><rect x="66" y="140" width="40" height="36"/><rect x="124" y="140" width="50" height="22"/><rect x="128" y="92" width="70" height="24"/><rect x="212" y="92" width="62" height="24"/></g><path class="bp__ground" d="M20 176H300"/><g class="bp__accent"><path d="M110 128H290" stroke-width="3"/><path d="M190 128V176"/></g><g class="bp__dim"><path d="M190 140H290M190 136v8M290 136v8"/><text x="222" y="156">4,0 m</text></g></svg></div>
+            <div class="pj__body">
+              <p class="pj__type">Residencial</p>
+              <h3>Casa com balanço de 4 m</h3>
+              <dl class="pj__specs"><div><dt>Área</dt><dd>420 m²</dd></div><div><dt>Sistema</dt><dd>Concreto armado e viga de transição</dd></div></dl>
+            </div>
+          </article>
+          <article class="pj pj--wide" data-photo="assets/fotos/projeto-4.jpg" data-alt="Recuperação de passarela de concreto">
+            <div class="pj__art"><svg class="bp" viewBox="0 0 320 200" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><g class="bp__grid"><path d="M0 0V200"/><path d="M20 0V200"/><path d="M40 0V200"/><path d="M60 0V200"/><path d="M80 0V200"/><path d="M100 0V200"/><path d="M120 0V200"/><path d="M140 0V200"/><path d="M160 0V200"/><path d="M180 0V200"/><path d="M200 0V200"/><path d="M220 0V200"/><path d="M240 0V200"/><path d="M260 0V200"/><path d="M280 0V200"/><path d="M300 0V200"/><path d="M320 0V200"/><path d="M0 0H320"/><path d="M0 20H320"/><path d="M0 40H320"/><path d="M0 60H320"/><path d="M0 80H320"/><path d="M0 100H320"/><path d="M0 120H320"/><path d="M0 140H320"/><path d="M0 160H320"/><path d="M0 180H320"/><path d="M0 200H320"/></g><g class="bp__main"><path d="M14 92H306M14 102H306"/><path d="M74 102V170M86 102V170M66 170H94"/><path d="M154 102V170M166 102V170M146 170H174"/><path d="M234 102V170M246 102V170M226 170H254"/></g><g class="bp__thin"><path d="M14 92V76"/><path d="M26 92V76"/><path d="M38 92V76"/><path d="M50 92V76"/><path d="M62 92V76"/><path d="M74 92V76"/><path d="M86 92V76"/><path d="M98 92V76"/><path d="M110 92V76"/><path d="M122 92V76"/><path d="M134 92V76"/><path d="M146 92V76"/><path d="M158 92V76"/><path d="M170 92V76"/><path d="M182 92V76"/><path d="M194 92V76"/><path d="M206 92V76"/><path d="M218 92V76"/><path d="M230 92V76"/><path d="M242 92V76"/><path d="M254 92V76"/><path d="M266 92V76"/><path d="M278 92V76"/><path d="M290 92V76"/><path d="M302 92V76"/><path d="M14 76H306"/></g><g class="bp__water"><path d="M20 182q9 -4 18 0t18 0"/><path d="M56 188q9 -4 18 0t18 0"/><path d="M92 182q9 -4 18 0t18 0"/><path d="M128 188q9 -4 18 0t18 0"/><path d="M164 182q9 -4 18 0t18 0"/><path d="M200 188q9 -4 18 0t18 0"/><path d="M236 182q9 -4 18 0t18 0"/><path d="M272 188q9 -4 18 0t18 0"/></g><g class="bp__accent"><path d="M104 104H136M184 104H216" stroke-width="3"/><path d="M150 108l-4 10 6 6M233 112l6 8"/></g><g class="bp__dim"><path d="M14 60H306M14 56v8M306 56v8"/><text x="140" y="52">48,0 m</text></g></svg></div>
+            <div class="pj__body">
+              <p class="pj__type">Recuperação estrutural</p>
+              <h3>Passarela de pedestres</h3>
+              <dl class="pj__specs"><div><dt>Vão total</dt><dd>48 m</dd></div><div><dt>Serviço</dt><dd>Laudo, reforço com fibra de carbono e tratamento de armaduras</dd></div></dl>
+            </div>
+          </article>
+        </div>
+        <p class="demo-note demo-note--dark">Projetos ilustrativos deste modelo de página.</p>
+      </div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="section section--blueprint process" id="processo" aria-labelledby="pr-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <h2 id="pr-title" class="h2" data-reveal>Como o projeto anda, do primeiro contato à concretagem.</h2>
+          <p class="section__lead" data-reveal>Cinco etapas, com uma entrega clara em cada uma. Você sabe o que está pronto e o que vem depois.</p>
+        </header>
+        <div class="steps">
+          <div class="steps__track" aria-hidden="true"><i class="steps__fill"></i></div>
+          <ol class="steps__list">
+            <li class="step"><span class="step__n">01</span><h3>Briefing e documentos</h3><p>Conversamos sobre a obra e recebemos a planta de arquitetura e a sondagem do terreno.</p></li>
+            <li class="step"><span class="step__n">02</span><h3>Concepção estrutural</h3><p>Posicionamos pilares e vigas junto com o arquiteto, antes de qualquer cálculo.</p></li>
+            <li class="step"><span class="step__n">03</span><h3>Cálculo e modelo 3D</h3><p>Modelamos a estrutura, verificamos cargas, vento e deformações e otimizamos as seções.</p></li>
+            <li class="step"><span class="step__n">04</span><h3>Pranchas e ART</h3><p>Entregamos formas, armaduras, quantitativos e memorial, com ART registrada no CREA.</p></li>
+            <li class="step"><span class="step__n">05</span><h3>Acompanhamento</h3><p>Visitamos a obra nas etapas críticas e respondemos às dúvidas do mestre de obras.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE / DIFERENCIAIS ============ -->
+    <section class="section section--light about" id="sobre" aria-labelledby="ab-title">
+      <div class="container about__grid">
+        <figure class="portrait" data-photo="assets/fotos/engenheiro.jpg" data-alt="Retrato do engenheiro responsável">
+          <div class="portrait__art" aria-hidden="true"><svg><use href="#logo-mark" /></svg></div>
+          <figcaption class="portrait__card"><strong data-cfg="engineer">Eng. Civil Nome Sobrenome</strong><span data-cfg="crea">CREA 000000000-0</span></figcaption>
+        </figure>
+        <div class="about__text">
+          <h2 id="ab-title" class="h2" data-reveal>Quem calcula é quem atende o telefone.</h2>
+          <p class="about__lead" data-reveal>A Tirante é um escritório enxuto de engenharia estrutural. O mesmo engenheiro que lança a estrutura revisa as pranchas, assina a ART e vai à obra. Sem repasse para terceiros e sem projeto de prateleira.</p>
+          <ul class="diffs">
+            <li data-reveal><svg aria-hidden="true"><use href="#i-check" /></svg><div><strong>Estrutura otimizada</strong><span>Seções e armaduras dimensionadas para gastar o aço e o concreto que a obra precisa, sem abrir mão da segurança.</span></div></li>
+            <li data-reveal><svg aria-hidden="true"><use href="#i-check" /></svg><div><strong>Compatibilizado antes da obra</strong><span>Conferimos a estrutura contra a arquitetura, a elétrica e a hidráulica para não furar viga no canteiro.</span></div></li>
+            <li data-reveal><svg aria-hidden="true"><use href="#i-check" /></svg><div><strong>Prazo fechado na proposta</strong><span>Cada etapa tem data. Se algo mudar no projeto de arquitetura, você sabe o impacto antes.</span></div></li>
+            <li data-reveal><svg aria-hidden="true"><use href="#i-check" /></svg><div><strong>Engenheiro disponível na execução</strong><span>Dúvida do mestre de obras tem resposta no mesmo dia, por mensagem ou visita.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="section section--dark testimonials" id="depoimentos" aria-labelledby="tm-title">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <h2 id="tm-title" class="h2" data-reveal>O que dizem arquitetos e construtoras.</h2>
+          <p class="section__lead" data-reveal>Quem trabalha com a gente costuma voltar no projeto seguinte.</p>
+        </header>
+        <div class="tm-grid">
+          <figure class="tm">
+            <svg class="tm__q" aria-hidden="true"><use href="#i-quote" /></svg>
+            <blockquote><p>A estrutura chegou compatibilizada com o nosso projeto. Não tivemos uma viga aparecendo no meio da janela na obra.</p></blockquote>
+            <figcaption><span class="tm__avatar" aria-hidden="true">AR</span><span><strong>Nome do cliente</strong><small>Arquiteta, escritório de arquitetura</small></span></figcaption>
+          </figure>
+          <figure class="tm">
+            <svg class="tm__q" aria-hidden="true"><use href="#i-quote" /></svg>
+            <blockquote><p>O projeto do galpão veio com as ligações detalhadas. A metalúrgica fabricou sem precisar ligar para tirar dúvida.</p></blockquote>
+            <figcaption><span class="tm__avatar" aria-hidden="true">CM</span><span><strong>Nome do cliente</strong><small>Diretor, construtora</small></span></figcaption>
+          </figure>
+          <figure class="tm">
+            <svg class="tm__q" aria-hidden="true"><use href="#i-quote" /></svg>
+            <blockquote><p>Tinha trincas na laje da garagem. O laudo explicou a causa em linguagem que eu entendi e o reforço resolveu.</p></blockquote>
+            <figcaption><span class="tm__avatar" aria-hidden="true">JS</span><span><strong>Nome do cliente</strong><small>Síndico, condomínio residencial</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="demo-note">Depoimentos ilustrativos deste modelo de página.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--light faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <header class="faq__head">
+          <h2 id="faq-title" class="h2" data-reveal>Dúvidas antes de começar.</h2>
+          <p class="section__lead" data-reveal>Não achou a sua? Mande no formulário que respondemos.</p>
+        </header>
+        <div class="faq__list">
+          <details class="qa" open>
+            <summary>Preciso de projeto estrutural para construir uma casa?</summary>
+            <p>Na maioria das prefeituras, o alvará de construção pede o projeto estrutural com ART. Mesmo onde não pedem, é ele que define a quantidade de aço e concreto e evita trincas e reforços depois da obra pronta.</p>
+          </details>
+          <details class="qa">
+            <summary>Quanto custa um projeto estrutural?</summary>
+            <p>Depende da área, do número de pavimentos e do sistema construtivo. Com a planta de arquitetura em mãos, enviamos a proposta com valor e prazo em até 48 horas úteis.</p>
+          </details>
+          <details class="qa">
+            <summary>Qual é o prazo de entrega?</summary>
+            <p>Uma residência térrea costuma levar de duas a quatro semanas. Edifícios e galpões variam com a complexidade, e o prazo de cada etapa fica fechado na proposta.</p>
+          </details>
+          <details class="qa">
+            <summary>O que eu preciso enviar para o orçamento?</summary>
+            <p>A planta de arquitetura (DWG ou PDF), a sondagem do terreno, se já tiver, e o endereço da obra. Se ainda não fez a sondagem, explicamos como contratar.</p>
+          </details>
+          <details class="qa">
+            <summary>Vocês emitem ART?</summary>
+            <p>Sim. Todo projeto, laudo e acompanhamento sai com a ART registrada no CREA, em nome do engenheiro responsável.</p>
+          </details>
+          <details class="qa">
+            <summary>Atendem obras em outras cidades?</summary>
+            <p>Projetos e laudos a partir de documentos atendemos em todo o Brasil, on-line. Visitas e acompanhamento de obra dependem da distância e entram na proposta.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta" id="contato" aria-labelledby="ct-title">
+      <div class="cta__grid">
+        <div class="cta__pitch">
+          <h2 id="ct-title" class="h2">Tem uma obra para tirar do papel?</h2>
+          <p>Conte o que vai construir ou o problema que apareceu. Respondemos com os próximos passos e o que precisamos para orçar.</p>
+          <ul class="cta__list">
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg> Proposta em até 48 horas úteis</li>
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg> Sem compromisso</li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate>
+          <div class="form__row">
+            <label class="field"><span>Seu nome</span><input name="nome" autocomplete="name" required /></label>
+            <label class="field"><span>Cidade da obra</span><input name="cidade" autocomplete="address-level2" /></label>
+          </div>
+          <fieldset class="field field--chips">
+            <legend>Tipo de serviço</legend>
+            <div class="chips">
+              <label><input type="radio" name="assunto" value="Concreto armado" checked /><span>Concreto armado</span></label>
+              <label><input type="radio" name="assunto" value="Estrutura metálica" /><span>Estrutura metálica</span></label>
+              <label><input type="radio" name="assunto" value="Fundações" /><span>Fundações</span></label>
+              <label><input type="radio" name="assunto" value="Laudo ou reforço" /><span>Laudo ou reforço</span></label>
+              <label><input type="radio" name="assunto" value="Acompanhamento de obra" /><span>Acompanhamento</span></label>
+            </div>
+          </fieldset>
+          <label class="field"><span>Área aproximada (m²)</span><input name="area" inputmode="numeric" placeholder="Ex.: 180" /></label>
+          <label class="field"><span>Conte sobre a obra</span><textarea name="mensagem" rows="3" placeholder="Ex.: sobrado de dois pavimentos, já tenho a planta e a sondagem."></textarea></label>
+          <button class="btn btn--dark" type="submit"><svg aria-hidden="true"><use href="#i-wa" /></svg> Enviar pelo WhatsApp</button>
+          <p class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#topo" aria-label="Tirante Engenharia Estrutural, voltar ao topo">
+          <svg class="brand__mark" aria-hidden="true"><use href="#logo-mark" /></svg>
+          <span class="brand__name">Tirante<small>Engenharia Estrutural</small></span>
+        </a>
+        <p class="footer__tag">Projeto estrutural, fundações, estruturas metálicas, laudos e reforço.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Como trabalhamos</a>
+        <a href="#sobre">Quem assina</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <div class="footer__contact" data-contacts>
+        <p><a href="#contato">Pedir orçamento pelo formulário</a></p>
+        <p class="footer__crea" data-cfg="crea">CREA 000000000-0</p>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> <span data-cfg="company">Tirante Engenharia Estrutural</span>. Todos os direitos reservados.</p>
+      <a class="credit" href="https://wesleymsqt.github.io/my-portfolio/" target="_blank" rel="noopener">Designed &amp; developed by <svg class="credit__logo" viewBox="3 -52 160 55" role="img" aria-label="wm"><path fill="currentColor" d="M18.6 0.9 17.7 0.1Q16.7 -10.7 15.7 -20Q14.6 -29.3 13.5 -38Q13.3 -40.1 12.7 -40.8Q12 -41.5 11 -41.5Q10 -41.5 8.7 -40.7Q7.4 -39.8 6 -38.4L4.8 -39.6Q8.3 -44.6 11.7 -47.1Q15 -49.6 18.4 -49.6Q22.2 -49.6 24.1 -47.5Q25.9 -45.4 26.2 -40.8Q26.8 -34.4 27.4 -26.5Q27.9 -18.7 28.3 -11Q32.9 -19.4 37.5 -28.6Q42.1 -37.9 46.9 -47.6H53Q53.4 -44.7 53.9 -39.8Q54.4 -34.9 54.9 -29.2Q55.3 -23.5 55.8 -18.1Q56.3 -12.6 56.7 -8.6Q60.2 -13.1 63 -16.8Q65.7 -20.5 68.5 -25.1Q70.1 -27.7 70.6 -30.3Q71.1 -32.9 70.1 -35.4L68.4 -39.8Q66.9 -43.9 68.8 -46.9Q70.6 -49.9 73.9 -49.9Q77.1 -49.9 78.7 -47.9Q80.2 -45.8 80.2 -42.6Q80.2 -40.3 79.2 -37.7Q78.1 -35 75.4 -30.2Q71.6 -23.5 65.6 -15.6Q59.6 -7.7 52.1 0.2L46.2 0.9L45.3 0.1Q44.5 -7.7 43.8 -15.1Q43 -22.5 41.9 -31.4Q38.2 -23.6 33.8 -15.2Q29.3 -6.9 24.9 0.2ZM87.6 0 75.4 0.7 74.6 0 82.3 -36.8Q83.2 -40.8 79.5 -42.3L77.7 -43.2L77.9 -44.2L96.5 -49.7L97.4 -48.8L95.3 -38Q100.4 -43.3 105.7 -46.5Q111 -49.6 115.6 -49.6Q118.8 -49.6 120.9 -47.7Q123 -45.7 123 -41.6Q123 -40.7 122.9 -39.8Q122.8 -38.9 122.7 -37.9Q127.7 -43.3 132.8 -46.5Q138 -49.6 142.7 -49.6Q145.9 -49.6 147.9 -47.7Q150 -45.7 150 -41.6Q150 -39.5 149.6 -37.2Q149.2 -35 148.6 -32.6L143.4 -11.2Q143 -9.6 142.7 -8.5Q142.4 -7.4 142.4 -6.6Q142.4 -4.5 144.1 -4.5Q145.6 -4.5 147.5 -5.8Q149.3 -7 151.5 -9.2L152.5 -8.2Q151.1 -6 148.8 -3.8Q146.5 -1.5 143.4 0Q140.4 1.5 136.6 1.5Q133.3 1.5 131.5 -0.1Q129.7 -1.6 129.7 -4.4Q129.7 -6.5 130.2 -8.8Q130.7 -11 131.4 -13.4L135.5 -30.3Q136.1 -32.9 136.6 -35.1Q137 -37.3 137 -38.7Q137 -42.2 133.8 -42.2Q129.2 -42.2 122.2 -35.3Q122.1 -35.1 122 -34.9Q122 -34.6 122 -34.3L119.2 -21.3Q118.1 -16 117.1 -10.7Q116.1 -5.4 115 0L102.9 0.7L102.1 0L108.8 -31.7Q109.2 -33.7 109.5 -35.5Q109.8 -37.2 109.8 -38.5Q109.8 -41.8 106.8 -41.8Q101.7 -41.8 94.8 -35.3L91.7 -21.3Q90.6 -16 89.6 -10.7Q88.6 -5.4 87.6 0Z"/><circle cx="152" cy="-5.5" r="7" fill="#ff6a13"/></svg></a>
+    </div>
+  </footer>
+
+  <a class="wa-float is-hidden" href="#contato" aria-label="Falar no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa" /></svg>
+  </a>
+</body>
+</html>
